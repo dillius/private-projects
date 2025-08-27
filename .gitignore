@@ -1,0 +1,8 @@
+# IDE files and directories
+.idea/
+.vscode/
+
+# IDE settings
+*.iml
+*.ipr
+*.iws
